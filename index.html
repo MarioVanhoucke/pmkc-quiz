@@ -9,6 +9,14 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=JetBrains+Mono:wght@400;600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
 <link rel="stylesheet" href="styles.css">
+<script data-goatcounter="https://pmkc-quiz.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+// Count in-app navigation (e.g. #bs, #quiz-..., #dashboard) as page views in GoatCounter.
+window.addEventListener('hashchange', function () {
+  if (window.goatcounter && window.goatcounter.count)
+    window.goatcounter.count({ path: location.pathname + location.hash });
+});
+</script>
 </head>
 <body>
 <header class="topbar">
